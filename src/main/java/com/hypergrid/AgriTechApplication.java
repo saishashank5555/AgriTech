@@ -11,5 +11,4 @@ public class AgriTechApplication {
 		SpringApplication.run(AgriTechApplication.class, args);
 		System.out.println("Agri Tech Project Running...");
 	}
-
 }

@@ -29,10 +29,12 @@ public class CommonDetails {
     private LocalDateTime updatedAt;
     private LocalDateTime lastLogin;
     private Boolean isDeleted;
-    private String role;
+    private Role role;
 
+    public CommonDetails() {
+    }
 
-    public CommonDetails(Long commonId, String firstName, String lastName, String email, String mobile, String password, String status, String preferredLanguage, Boolean isActive, LocalDateTime createdAt, LocalDateTime updatedAt, LocalDateTime lastLogin, Boolean isDeleted, String role) {
+    public CommonDetails(Long commonId, String firstName, String lastName, String email, String mobile, String password, String status, String preferredLanguage, Boolean isActive, LocalDateTime createdAt, LocalDateTime updatedAt, LocalDateTime lastLogin, Boolean isDeleted, Role role) {
         this.commonId = commonId;
         this.firstName = firstName;
         this.lastName = lastName;
@@ -47,9 +49,6 @@ public class CommonDetails {
         this.lastLogin = lastLogin;
         this.isDeleted = isDeleted;
         this.role = role;
-    }
-
-    public CommonDetails() {
     }
 
     public Long getCommonId() {
@@ -156,11 +155,11 @@ public class CommonDetails {
         isDeleted = deleted;
     }
 
-    public String getRole() {
+    public Role getRole() {
         return role;
     }
 
-    public void setRole(String role) {
+    public void setRole(Role role) {
         this.role = role;
     }
 
@@ -180,7 +179,7 @@ public class CommonDetails {
                 ", updatedAt=" + updatedAt +
                 ", lastLogin=" + lastLogin +
                 ", isDeleted=" + isDeleted +
-                ", role='" + role + '\'' +
+                ", role=" + role +
                 '}';
     }
 }
